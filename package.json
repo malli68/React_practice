@@ -1,0 +1,15 @@
+{
+  "name": "dec-07-2025",
+  "version": "1.0.0",
+  "description": "react app from scratch",
+  "license": "ISC",
+  "author": "VNR",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  }
+}
